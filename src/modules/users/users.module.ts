@@ -1,6 +1,12 @@
 import { Module } from '@nestjs/common';
+import { TypeOrmModule } from '@nestjs/typeorm';
 
-@Module({})
+import { User } from './users.entity.js';
+// import { UserRepository } from './users.repository.js';
+
+@Module({
+  imports: [TypeOrmModule.forFeature([User])],
+})
 class UsersModule {}
 
 export { UsersModule };
