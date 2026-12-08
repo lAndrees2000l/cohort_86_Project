@@ -1,0 +1,4 @@
+export enum INSURANCES_TYPES {
+  CASCO = 'CASCO',
+  LIABILITY = 'LIABILITY',
+}
