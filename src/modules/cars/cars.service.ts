@@ -21,7 +21,7 @@ class CarsService {
     entity.active = true;
     await this.repository.save(entity);
 
-    return this.mapper.mapDtoToEntity(entity);
+    return this.mapper.mapEntityToDto(entity);
   }
 
   async getAllActiveCars(): Promise<CarsDto[]> {
