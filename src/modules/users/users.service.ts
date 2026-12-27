@@ -7,14 +7,13 @@ import { ROLE } from './enums/role.enum.js';
 import { UserDto } from './dto/responses/users.dto.js';
 import { UserSaveDto } from './dto/requests/users.save-dto.js';
 import { UserUpdateDto } from './dto/requests/user.update-dto.js';
-import { UserMapper } from './dto/users.mapper.js';
-import { Entity } from 'typeorm';
+import { UsersMapper } from './dto/users.mapper.js';
 
 @Injectable()
 class UsersService {
   constructor(
     private readonly repository: UserRepository,
-    private readonly mapper: UserMapper,
+    private readonly mapper: UsersMapper,
   ) {}
 
   async createUser(userSaveDto: UserSaveDto): Promise<UserDto> {

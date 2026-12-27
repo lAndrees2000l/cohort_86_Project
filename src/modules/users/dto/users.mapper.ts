@@ -6,7 +6,7 @@ import { UserDto } from './responses/users.dto.js';
 import { User } from '../users.entity.js';
 
 @Injectable()
-export class UserMapper {
+export class UsersMapper {
   // Клиент будет делать запрос на создание пользователя с таким entity
   mapDtoToEntity(userSaveDto: UserSaveDto): User {
     const entity: User = new User();
